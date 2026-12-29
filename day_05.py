@@ -54,7 +54,8 @@ student = {"name": "Sakshi",
     "age": 21,
     "college": "VJTI",
     "CGPA": 9.5}
-print(student.values())
+for key, value in student.items():
+    print(f"{key}: {value}")
 
 #Exercise 9. Add a new subject and update the student's CGPA in your dictionary. Then loop through all key-value pairs.
 
@@ -73,3 +74,4 @@ students = {
 
 for student_id, student_info in students.items():
     print(f"Name: {student_info['name']}, Marks: {student_info['marks']}")
+
