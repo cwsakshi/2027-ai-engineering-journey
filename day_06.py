@@ -1,12 +1,9 @@
-def add_number(num1, num2):
-    result = num1 + num2
-    print(result)
+def calculate_average(*marks):
+    total = sum(marks)
+    average = total / len(marks)
 
-add_number(10, 20)
-add_number(50, 30)
-add_number(100, 200)
+    return average
 
-def greet(name):
-    print(f"Hello, {name}! Welcome to Python.")
+print(f"Average marks: {calculate_average(85, 90, 78, 92, 88)}")
 
-greet("Sakshi" )
+
