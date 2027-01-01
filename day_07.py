@@ -55,4 +55,82 @@ print(f"List: {skills_list}")
 joined_skills = " | ".join(skills_list)
 print(f"Joined: {joined_skills}")
 
+#Exercise 8 — Username validator
+
+username = input("Enter your username: ")
+
+if len(username) < 5:
+    print("Invalid username: Minimum 5 characters required.")
+
+elif not username.isalnum():
+    print("Invalid username: Only letters and numbers allowed.")
+
+else:
+    print("Valid username!")
+
+#Exercise 9 — Palindrome checker
+
+word = input("Enter a word: ")
+
+word = word.lower()
+
+if word == word[::-1]:
+    print("It is a palindrome!")
+
+else:
+    print("It is not a palindrome.")
+
+# Exercise 10 — Mini project: Text analyser
+
+paragraph = input("Enter a paragraph: ")
+
+# 1. Total characters
+total_characters = len(paragraph)
+
+# 2. Characters excluding spaces
+characters_without_spaces = len(paragraph.replace(" ", ""))
+
+# 3. Total words
+total_words = len(paragraph.split())
+
+# 4. Number of vowels
+vowels = "aeiou"
+vowel_count = 0
+
+for char in paragraph.lower():
+    if char in vowels:
+        vowel_count += 1
+
+# 5. Number of consonants
+consonant_count = 0
+
+for char in paragraph.lower():
+    if char.isalpha() and char not in vowels:
+        consonant_count += 1
+
+# 6. Count letter a
+a_count = paragraph.lower().count("a")
+
+# 7. Uppercase
+uppercase_text = paragraph.upper()
+
+# 8. Lowercase
+lowercase_text = paragraph.lower()
+
+# 9. Reversed paragraph
+reversed_text = paragraph[::-1]
+
+# Display results
+print("\n----- TEXT ANALYSER RESULTS -----")
+
+print("Total characters:", total_characters)
+print("Characters without spaces:", characters_without_spaces)
+print("Total words:", total_words)
+print("Number of vowels:", vowel_count)
+print("Number of consonants:", consonant_count)
+print("Number of letter a:", a_count)
+print("Uppercase:", uppercase_text)
+print("Lowercase:", lowercase_text)
+print("Reversed paragraph:", reversed_text)
+
 
