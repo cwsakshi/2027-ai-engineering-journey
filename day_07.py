@@ -1,5 +1,5 @@
 #Exercise 1 — Basic string information
-"""
+'''
 full_name = "Sakshi Singh"
 
 print(f"Full Name:{full_name}")
@@ -45,7 +45,7 @@ sentence = input("Enter a sentence: ")
 count = sentence.lower().count("a")
 print("Number of a:", count)
 
-"""
+
 
 #Exercise 7 — Split and join
 
@@ -55,11 +55,11 @@ print(f"List: {skills_list}")
 joined_skills = " | ".join(skills_list)
 print(f"Joined: {joined_skills}")
 
+
 #Exercise 8 — Username validator
 
-username = input("Enter your username: ")
-
-if len(username) < 5:
+username = input("Enter a username: ")
+if len(username) < 5 :
     print("Invalid username: Minimum 5 characters required.")
 
 elif not username.isalnum():
@@ -80,7 +80,7 @@ if word == word[::-1]:
 else:
     print("It is not a palindrome.")
 
-# Exercise 10 — Mini project: Text analyser
+#Exercise 10 — Mini project: Text analyser
 
 paragraph = input("Enter a paragraph: ")
 
@@ -90,10 +90,11 @@ total_characters = len(paragraph)
 # 2. Characters excluding spaces
 characters_without_spaces = len(paragraph.replace(" ", ""))
 
-# 3. Total words
+## 3. Total words
 total_words = len(paragraph.split())
 
 # 4. Number of vowels
+
 vowels = "aeiou"
 vowel_count = 0
 
@@ -132,5 +133,13 @@ print("Number of letter a:", a_count)
 print("Uppercase:", uppercase_text)
 print("Lowercase:", lowercase_text)
 print("Reversed paragraph:", reversed_text)
+
+'''
+
+
+print("-".join(["A", "B"]))
+
+
+
 
 
