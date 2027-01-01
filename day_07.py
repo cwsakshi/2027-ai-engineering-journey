@@ -1,5 +1,5 @@
 #Exercise 1 — Basic string information
-'''
+
 full_name = "Sakshi Singh"
 
 print(f"Full Name:{full_name}")
@@ -10,7 +10,7 @@ print(f"Length: {len(full_name)}")
 #Exercise 2 — String slicing
 
 text = "Artificial Intelligence"
-print(f"First 10 character: {text[:11]}")
+print(f"First 10 character: {text[:10]}")
 print(f"Last 5 character: {text[-5:]}")
 print(f"Index 2 to 12: {text[2:13]}")
 print(f"Reversed string: {text[::-1]}")
@@ -88,7 +88,7 @@ paragraph = input("Enter a paragraph: ")
 total_characters = len(paragraph)
 
 # 2. Characters excluding spaces
-characters_without_spaces = len(paragraph.replace(" ", ""))
+characters_without_spaces = len("".join(paragraph.split()))
 
 ## 3. Total words
 total_words = len(paragraph.split())
@@ -134,10 +134,10 @@ print("Uppercase:", uppercase_text)
 print("Lowercase:", lowercase_text)
 print("Reversed paragraph:", reversed_text)
 
-'''
 
 
-print("-".join(["A", "B"]))
+
+
 
 
 
